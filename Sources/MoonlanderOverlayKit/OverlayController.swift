@@ -1,4 +1,5 @@
 import AppKit
+import UniformTypeIdentifiers
 
 /// Owns the overlay window, keymap, and direct-HID layer/physical-key source.
 @MainActor
@@ -33,7 +34,21 @@ public final class OverlayController: NSObject, NSWindowDelegate {
 
     public private(set) var highlightStyle: KeyHighlightStyle = .ledColor
     public var keymapTitle: String {
-        keymap.map { "\($0.title) · \($0.revision)" } ?? "no layout loaded"
+        guard let keymap else { return "no layout loaded" }
+        let identity = keymap.layoutHash.map { "\($0)/\(keymap.revision)" } ?? keymap.revision
+        return "\(keymap.title) · \(identity)"
+    }
+
+    public var canImportFromOryx: Bool {
+        flashedIdentity != nil
+    }
+
+    public var isImportingLayout: Bool {
+        importingLayout
+    }
+
+    public var usesCustomLayout: Bool {
+        LayoutLocation.hasExplicitOverride || LayoutLocation.hasImportedKeymap
     }
 
     public var layerChoices: [LayerChoice] {
@@ -62,20 +77,27 @@ public final class OverlayController: NSObject, NSWindowDelegate {
         }
     }
 
-    /// Non-nil when the board reports a revision the overlay was not built from,
+    /// Non-nil when the board reports a layout/revision the overlay was not built from,
     /// in which case the keycaps may not match what the keyboard actually does.
     public var revisionWarning: String? {
-        guard let keymap, let flashedIdentity, !flashedIdentity.matches(revision: keymap.revision) else {
+        guard let keymap, let flashedIdentity,
+              !flashedIdentity.matches(layoutHash: keymap.layoutHash, revision: keymap.revision)
+        else {
             return nil
         }
-        return "⚠️ board \(flashedIdentity.revision) · overlay \(keymap.revision) — re-import layout"
+        let overlayIdentity = keymap.layoutHash.map { "\($0)/\(keymap.revision)" } ?? keymap.revision
+        if let layoutHash = keymap.layoutHash, layoutHash != flashedIdentity.layoutHash {
+            return "⚠️ board \(flashedIdentity.serialNumber) · overlay \(overlayIdentity) — different layout"
+        }
+        return "⚠️ board \(flashedIdentity.serialNumber) · overlay \(overlayIdentity) — import from Oryx"
     }
 
     public var boardSummary: String {
-        guard let flashedIdentity else { return "board: flashed revision not readable" }
+        guard let flashedIdentity else { return "board: flashed identity not readable" }
         guard let keymap else { return "board: \(flashedIdentity.serialNumber)" }
-        let mark = flashedIdentity.matches(revision: keymap.revision) ? "✓" : "⚠️"
-        return "board: \(flashedIdentity.serialNumber) · overlay: \(keymap.revision) \(mark)"
+        let mark = flashedIdentity.matches(layoutHash: keymap.layoutHash, revision: keymap.revision) ? "✓" : "⚠️"
+        let overlayIdentity = keymap.layoutHash.map { "\($0)/\(keymap.revision)" } ?? keymap.revision
+        return "board: \(flashedIdentity.serialNumber) · overlay: \(overlayIdentity) \(mark)"
     }
 
     private func refreshFlashedIdentity() {
@@ -92,6 +114,11 @@ public final class OverlayController: NSObject, NSWindowDelegate {
     private var availability: KeyboardStateClient.Availability = .stopped
     private var loadFailure: String?
     private var flashedIdentity: KeyboardIdentity?
+    private var importingLayout = false
+    private var importFailure: String?
+    private var importTask: Task<Void, Never>?
+    /// One automatic import attempt per flashed revision and process.
+    private var attemptedAutoImports = Set<String>()
 
     private static let frameDefaultsKey = "OverlayPanelFrame"
     private static let manualLayerKey = "ManualLayerIndex"
@@ -124,6 +151,7 @@ public final class OverlayController: NSObject, NSWindowDelegate {
         refreshFlashedIdentity()
         loadKeymap()
         applyState()
+        autoImportIfNeeded()
     }
 
     // MARK: - Visibility
@@ -138,6 +166,7 @@ public final class OverlayController: NSObject, NSWindowDelegate {
         panel.orderFrontRegardless()
         updateClientLifecycle()
         applyState()
+        autoImportIfNeeded()
     }
 
     public func hide() {
@@ -153,6 +182,8 @@ public final class OverlayController: NSObject, NSWindowDelegate {
 
     public func shutdown() {
         saveFrame()
+        importTask?.cancel()
+        importTask = nil
         client?.stop()
         client = nil
     }
@@ -237,11 +268,96 @@ public final class OverlayController: NSObject, NSWindowDelegate {
         refreshFlashedIdentity()
         loadKeymap()
         applyState()
+        autoImportIfNeeded()
     }
 
     public func revealLayoutFile() {
-        guard let url = Self.resolvedKeymapURL() else { return }
+        guard let url = LayoutLocation.resolveKeymapURL() else { return }
         NSWorkspace.shared.activateFileViewerSelecting([url])
+    }
+
+    /// Fetches the board's current layout from Oryx, saves it for future launches, and
+    /// shows it immediately. No Keymapp and no rebuild required.
+    public func importFromOryx() {
+        refreshFlashedIdentity()
+        guard let identity = flashedIdentity else {
+            importFailure = "no ZSA board found"
+            applyState()
+            return
+        }
+        startOryxImport(identity: identity)
+    }
+
+    /// Lets the user point the overlay at a keymap JSON file on disk.
+    public func chooseLayoutFile() {
+        let panel = NSOpenPanel()
+        panel.allowedContentTypes = [.json]
+        panel.canChooseDirectories = false
+        panel.allowsMultipleSelection = false
+        panel.prompt = "Use Layout"
+        panel.message = "Choose a MoonlanderOverlay keymap JSON file."
+        guard panel.runModal() == .OK, let url = panel.url else { return }
+        UserDefaults.standard.set(url.path, forKey: LayoutLocation.overrideDefaultsKey)
+        importFailure = nil
+        attemptedAutoImports.removeAll()
+        reloadKeymap()
+    }
+
+    /// Drops the chosen/imported layouts and returns to the layout bundled with the app.
+    public func useBundledLayout() {
+        UserDefaults.standard.removeObject(forKey: LayoutLocation.overrideDefaultsKey)
+        try? LayoutLocation.removeImported()
+        importFailure = nil
+        attemptedAutoImports.removeAll()
+        reloadKeymap()
+    }
+
+    private func startOryxImport(identity: KeyboardIdentity) {
+        importTask?.cancel()
+        importingLayout = true
+        importFailure = nil
+        applyState()
+        importTask = Task { [weak self] in
+            guard let self else { return }
+            do {
+                let keymap = try await OryxImporter.fetchKeymap(
+                    layoutHash: identity.layoutHash,
+                    revision: identity.revision
+                )
+                try Task.checkCancellation()
+                guard keymap.layoutHash == identity.layoutHash, keymap.revision == identity.revision else {
+                    throw OryxImportError.invalidData("Oryx returned a different revision.")
+                }
+                try LayoutLocation.saveImported(keymap)
+                UserDefaults.standard.removeObject(forKey: LayoutLocation.overrideDefaultsKey)
+                self.loadKeymap()
+                self.importFailure = self.keymap == nil ? "imported layout did not load" : nil
+            } catch is CancellationError {
+                // A newer import (or shutdown) superseded this one; leave its state alone.
+                return
+            } catch {
+                self.importFailure = error.localizedDescription
+            }
+            self.importingLayout = false
+            self.applyState()
+        }
+    }
+
+    /// After a flash the board reports a new revision even when the layout content is
+    /// unchanged. Import the exact revision Oryx has for the board so the overlay never
+    /// goes stale after a firmware update. Explicit file choices are left alone.
+    private func autoImportIfNeeded() {
+        guard !importingLayout,
+              !LayoutLocation.hasExplicitOverride,
+              let identity = flashedIdentity,
+              let keymap,
+              !identity.matches(layoutHash: keymap.layoutHash, revision: keymap.revision),
+              !attemptedAutoImports.contains(identity.serialNumber)
+        else {
+            return
+        }
+        attemptedAutoImports.insert(identity.serialNumber)
+        startOryxImport(identity: identity)
     }
 
     public func retryStatus() {
@@ -252,11 +368,11 @@ public final class OverlayController: NSObject, NSWindowDelegate {
 
     private func loadKeymap() {
         do {
-            let keymap = try Self.loadKeymapFromDisk()
-            try keymap.validate()
+            let keymap = try LayoutLocation.resolveKeymapURL().map { try Keymap.load(url: $0) } ?? Keymap.bundled()
             self.keymap = keymap
             view.keymap = keymap
             loadFailure = nil
+            importFailure = nil
             if keymap.layers.allSatisfy({ $0.index != manualLayer }) {
                 manualLayer = keymap.layers.first?.index ?? 0
             }
@@ -314,6 +430,7 @@ public final class OverlayController: NSObject, NSWindowDelegate {
         view.pressedKeyIDs = pressed
         applyState(notifyMenu: previousLayer != displayLayerIndex
             || previousSummary != statusSummary || previousBoard != boardSummary)
+        autoImportIfNeeded()
     }
 
     private func applyState(notifyMenu: Bool = true) {
@@ -332,6 +449,12 @@ public final class OverlayController: NSObject, NSWindowDelegate {
     private var statusWarning: String? {
         if let loadFailure {
             return loadFailure
+        }
+        if importingLayout {
+            return "importing layout from Oryx…"
+        }
+        if let importFailure {
+            return "⚠️ Oryx import failed — \(importFailure)"
         }
         if let revisionWarning {
             return revisionWarning
@@ -393,25 +516,4 @@ public final class OverlayController: NSObject, NSWindowDelegate {
         UserDefaults.standard.set(NSStringFromRect(panel.frame), forKey: Self.frameDefaultsKey)
     }
 
-    /// Environment override, then the app bundle's Resources, then the SwiftPM resource
-    /// bundle (which covers `swift run` and `swift test`).
-    private static func resolvedKeymapURL() -> URL? {
-        if let override = ProcessInfo.processInfo.environment["MOONLANDER_KEYMAP"], !override.isEmpty {
-            let url = URL(fileURLWithPath: override)
-            if FileManager.default.fileExists(atPath: url.path) {
-                return url
-            }
-        }
-        if let url = Bundle.main.url(forResource: "keymap", withExtension: "json") {
-            return url
-        }
-        return Bundle.module.url(forResource: "keymap", withExtension: "json")
-    }
-
-    private static func loadKeymapFromDisk() throws -> Keymap {
-        if let url = resolvedKeymapURL() {
-            return try Keymap.load(url: url)
-        }
-        return try Keymap.bundled()
-    }
 }

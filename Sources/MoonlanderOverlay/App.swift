@@ -101,6 +101,17 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
 
         menu.addItem(menuItem(controller.isVisible ? "Hide Overlay  (⌃⌥K)" : "Show Overlay  (⌃⌥K)",
                               action: #selector(toggleOverlay)))
+
+        let importLayout = menuItem(
+            controller.isImportingLayout ? "Importing Layout from Oryx…" : "Import Layout from Oryx",
+            action: #selector(importLayoutFromOryx)
+        )
+        importLayout.isEnabled = controller.canImportFromOryx && !controller.isImportingLayout
+        menu.addItem(importLayout)
+        menu.addItem(menuItem("Choose Layout File…", action: #selector(chooseLayoutFile)))
+        let bundled = menuItem("Use Bundled Layout", action: #selector(useBundledLayout))
+        bundled.isEnabled = controller.usesCustomLayout
+        menu.addItem(bundled)
         menu.addItem(menuItem("Reveal Layout File", action: #selector(revealLayoutFile)))
         menu.addItem(.separator())
 
@@ -214,6 +225,18 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
 
     @objc private func revealLayoutFile() {
         controller.revealLayoutFile()
+    }
+
+    @objc private func importLayoutFromOryx() {
+        controller.importFromOryx()
+    }
+
+    @objc private func chooseLayoutFile() {
+        controller.chooseLayoutFile()
+    }
+
+    @objc private func useBundledLayout() {
+        controller.useBundledLayout()
     }
 
     @objc private func followKeyboard() {

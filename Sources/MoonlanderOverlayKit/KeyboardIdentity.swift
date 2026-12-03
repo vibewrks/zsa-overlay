@@ -30,6 +30,12 @@ public struct KeyboardIdentity: Sendable, Equatable {
     public func matches(revision other: String) -> Bool {
         revision == other
     }
+
+    /// True when the overlay belongs to this board and reports the flashed revision.
+    /// A keymap without a layout hash (older files) only compares revisions.
+    public func matches(layoutHash otherLayoutHash: String?, revision otherRevision: String) -> Bool {
+        revision == otherRevision && (otherLayoutHash == nil || layoutHash == otherLayoutHash)
+    }
 }
 
 public enum KeyboardIdentityReader {

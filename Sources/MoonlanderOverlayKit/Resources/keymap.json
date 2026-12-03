@@ -1,3888 +1,3912 @@
 {
-  "title": "learning dvorak",
-  "revision": "rba3al",
-  "keys": [
-    {
-      "id": 0,
-      "x": 0.0,
-      "y": 0.375,
-      "width": 1.0,
-      "height": 1.0,
-      "rotation": 0.0
-    },
-    {
-      "id": 1,
-      "x": 1.0,
-      "y": 0.375,
-      "width": 1.0,
-      "height": 1.0,
-      "rotation": 0.0
-    },
-    {
-      "id": 2,
-      "x": 2.0,
-      "y": 0.125,
-      "width": 1.0,
-      "height": 1.0,
-      "rotation": 0.0
-    },
-    {
-      "id": 3,
-      "x": 3.0,
-      "y": 0.0,
-      "width": 1.0,
-      "height": 1.0,
-      "rotation": 0.0
-    },
-    {
-      "id": 4,
-      "x": 4.0,
-      "y": 0.125,
-      "width": 1.0,
-      "height": 1.0,
-      "rotation": 0.0
-    },
-    {
-      "id": 5,
-      "x": 5.0,
-      "y": 0.25,
-      "width": 1.0,
-      "height": 1.0,
-      "rotation": 0.0
-    },
-    {
-      "id": 6,
-      "x": 6.0,
-      "y": 0.25,
-      "width": 1.0,
-      "height": 1.0,
-      "rotation": 0.0
-    },
-    {
-      "id": 7,
-      "x": 0.0,
-      "y": 1.375,
-      "width": 1.0,
-      "height": 1.0,
-      "rotation": 0.0
-    },
-    {
-      "id": 8,
-      "x": 1.0,
-      "y": 1.375,
-      "width": 1.0,
-      "height": 1.0,
-      "rotation": 0.0
-    },
-    {
-      "id": 9,
-      "x": 2.0,
-      "y": 1.125,
-      "width": 1.0,
-      "height": 1.0,
-      "rotation": 0.0
-    },
-    {
-      "id": 10,
-      "x": 3.0,
-      "y": 1.0,
-      "width": 1.0,
-      "height": 1.0,
-      "rotation": 0.0
-    },
-    {
-      "id": 11,
-      "x": 4.0,
-      "y": 1.125,
-      "width": 1.0,
-      "height": 1.0,
-      "rotation": 0.0
-    },
-    {
-      "id": 12,
-      "x": 5.0,
-      "y": 1.25,
-      "width": 1.0,
-      "height": 1.0,
-      "rotation": 0.0
-    },
-    {
-      "id": 13,
-      "x": 6.0,
-      "y": 1.25,
-      "width": 1.0,
-      "height": 1.0,
-      "rotation": 0.0
-    },
-    {
-      "id": 14,
-      "x": 0.0,
-      "y": 2.375,
-      "width": 1.0,
-      "height": 1.0,
-      "rotation": 0.0
-    },
-    {
-      "id": 15,
-      "x": 1.0,
-      "y": 2.375,
-      "width": 1.0,
-      "height": 1.0,
-      "rotation": 0.0
-    },
-    {
-      "id": 16,
-      "x": 2.0,
-      "y": 2.125,
-      "width": 1.0,
-      "height": 1.0,
-      "rotation": 0.0
-    },
-    {
-      "id": 17,
-      "x": 3.0,
-      "y": 2.0,
-      "width": 1.0,
-      "height": 1.0,
-      "rotation": 0.0
-    },
-    {
-      "id": 18,
-      "x": 4.0,
-      "y": 2.125,
-      "width": 1.0,
-      "height": 1.0,
-      "rotation": 0.0
-    },
-    {
-      "id": 19,
-      "x": 5.0,
-      "y": 2.25,
-      "width": 1.0,
-      "height": 1.0,
-      "rotation": 0.0
-    },
-    {
-      "id": 20,
-      "x": 6.0,
-      "y": 2.25,
-      "width": 1.0,
-      "height": 1.0,
-      "rotation": 0.0
-    },
-    {
-      "id": 21,
-      "x": 0.0,
-      "y": 3.375,
-      "width": 1.0,
-      "height": 1.0,
-      "rotation": 0.0
-    },
-    {
-      "id": 22,
-      "x": 1.0,
-      "y": 3.375,
-      "width": 1.0,
-      "height": 1.0,
-      "rotation": 0.0
-    },
-    {
-      "id": 23,
-      "x": 2.0,
-      "y": 3.125,
-      "width": 1.0,
-      "height": 1.0,
-      "rotation": 0.0
-    },
-    {
-      "id": 24,
-      "x": 3.0,
-      "y": 3.0,
-      "width": 1.0,
-      "height": 1.0,
-      "rotation": 0.0
-    },
-    {
-      "id": 25,
-      "x": 4.0,
-      "y": 3.125,
-      "width": 1.0,
-      "height": 1.0,
-      "rotation": 0.0
-    },
-    {
-      "id": 26,
-      "x": 5.0,
-      "y": 3.25,
-      "width": 1.0,
-      "height": 1.0,
-      "rotation": 0.0
-    },
-    {
-      "id": 27,
-      "x": 0.0,
-      "y": 4.375,
-      "width": 1.0,
-      "height": 1.0,
-      "rotation": 0.0
-    },
-    {
-      "id": 28,
-      "x": 1.0,
-      "y": 4.375,
-      "width": 1.0,
-      "height": 1.0,
-      "rotation": 0.0
-    },
-    {
-      "id": 29,
-      "x": 2.0,
-      "y": 4.125,
-      "width": 1.0,
-      "height": 1.0,
-      "rotation": 0.0
-    },
-    {
-      "id": 30,
-      "x": 3.0,
-      "y": 4.0,
-      "width": 1.0,
-      "height": 1.0,
-      "rotation": 0.0
-    },
-    {
-      "id": 31,
-      "x": 4.0,
-      "y": 4.125,
-      "width": 1.0,
-      "height": 1.0,
-      "rotation": 0.0
-    },
-    {
-      "id": 32,
-      "x": 5.0,
-      "y": 4.5,
-      "width": 2.0,
-      "height": 1.0,
-      "rotation": 0.0
-    },
-    {
-      "id": 33,
-      "x": 5.0,
-      "y": 5.5,
-      "width": 1.0,
-      "height": 1.5,
-      "rotation": 0.0
-    },
-    {
-      "id": 34,
-      "x": 6.0,
-      "y": 5.5,
-      "width": 1.0,
-      "height": 1.5,
-      "rotation": 0.0
-    },
-    {
-      "id": 35,
-      "x": 7.0,
-      "y": 5.5,
-      "width": 1.0,
-      "height": 1.5,
-      "rotation": 0.0
-    },
-    {
-      "id": 36,
-      "x": 10.0,
-      "y": 0.25,
-      "width": 1.0,
-      "height": 1.0,
-      "rotation": 0.0
-    },
-    {
-      "id": 37,
-      "x": 11.0,
-      "y": 0.25,
-      "width": 1.0,
-      "height": 1.0,
-      "rotation": 0.0
-    },
-    {
-      "id": 38,
-      "x": 12.0,
-      "y": 0.125,
-      "width": 1.0,
-      "height": 1.0,
-      "rotation": 0.0
-    },
-    {
-      "id": 39,
-      "x": 13.0,
-      "y": 0.0,
-      "width": 1.0,
-      "height": 1.0,
-      "rotation": 0.0
-    },
-    {
-      "id": 40,
-      "x": 14.0,
-      "y": 0.125,
-      "width": 1.0,
-      "height": 1.0,
-      "rotation": 0.0
-    },
-    {
-      "id": 41,
-      "x": 15.0,
-      "y": 0.375,
-      "width": 1.0,
-      "height": 1.0,
-      "rotation": 0.0
-    },
-    {
-      "id": 42,
-      "x": 16.0,
-      "y": 0.375,
-      "width": 1.0,
-      "height": 1.0,
-      "rotation": 0.0
-    },
-    {
-      "id": 43,
-      "x": 10.0,
-      "y": 1.25,
-      "width": 1.0,
-      "height": 1.0,
-      "rotation": 0.0
-    },
-    {
-      "id": 44,
-      "x": 11.0,
-      "y": 1.25,
-      "width": 1.0,
-      "height": 1.0,
-      "rotation": 0.0
-    },
-    {
-      "id": 45,
-      "x": 12.0,
-      "y": 1.125,
-      "width": 1.0,
-      "height": 1.0,
-      "rotation": 0.0
-    },
-    {
-      "id": 46,
-      "x": 13.0,
-      "y": 1.0,
-      "width": 1.0,
-      "height": 1.0,
-      "rotation": 0.0
-    },
-    {
-      "id": 47,
-      "x": 14.0,
-      "y": 1.125,
-      "width": 1.0,
-      "height": 1.0,
-      "rotation": 0.0
-    },
-    {
-      "id": 48,
-      "x": 15.0,
-      "y": 1.375,
-      "width": 1.0,
-      "height": 1.0,
-      "rotation": 0.0
-    },
-    {
-      "id": 49,
-      "x": 16.0,
-      "y": 1.375,
-      "width": 1.0,
-      "height": 1.0,
-      "rotation": 0.0
-    },
-    {
-      "id": 50,
-      "x": 10.0,
-      "y": 2.25,
-      "width": 1.0,
-      "height": 1.0,
-      "rotation": 0.0
-    },
-    {
-      "id": 51,
-      "x": 11.0,
-      "y": 2.25,
-      "width": 1.0,
-      "height": 1.0,
-      "rotation": 0.0
-    },
-    {
-      "id": 52,
-      "x": 12.0,
-      "y": 2.125,
-      "width": 1.0,
-      "height": 1.0,
-      "rotation": 0.0
-    },
-    {
-      "id": 53,
-      "x": 13.0,
-      "y": 2.0,
-      "width": 1.0,
-      "height": 1.0,
-      "rotation": 0.0
-    },
-    {
-      "id": 54,
-      "x": 14.0,
-      "y": 2.125,
-      "width": 1.0,
-      "height": 1.0,
-      "rotation": 0.0
-    },
-    {
-      "id": 55,
-      "x": 15.0,
-      "y": 2.375,
-      "width": 1.0,
-      "height": 1.0,
-      "rotation": 0.0
-    },
-    {
-      "id": 56,
-      "x": 16.0,
-      "y": 2.375,
-      "width": 1.0,
-      "height": 1.0,
-      "rotation": 0.0
-    },
-    {
-      "id": 57,
-      "x": 11.0,
-      "y": 3.25,
-      "width": 1.0,
-      "height": 1.0,
-      "rotation": 0.0
-    },
-    {
-      "id": 58,
-      "x": 12.0,
-      "y": 3.125,
-      "width": 1.0,
-      "height": 1.0,
-      "rotation": 0.0
-    },
-    {
-      "id": 59,
-      "x": 13.0,
-      "y": 3.0,
-      "width": 1.0,
-      "height": 1.0,
-      "rotation": 0.0
-    },
-    {
-      "id": 60,
-      "x": 14.0,
-      "y": 3.125,
-      "width": 1.0,
-      "height": 1.0,
-      "rotation": 0.0
-    },
-    {
-      "id": 61,
-      "x": 15.0,
-      "y": 3.375,
-      "width": 1.0,
-      "height": 1.0,
-      "rotation": 0.0
-    },
-    {
-      "id": 62,
-      "x": 16.0,
-      "y": 3.375,
-      "width": 1.0,
-      "height": 1.0,
-      "rotation": 0.0
-    },
-    {
-      "id": 63,
-      "x": 12.0,
-      "y": 4.125,
-      "width": 1.0,
-      "height": 1.0,
-      "rotation": 0.0
-    },
-    {
-      "id": 64,
-      "x": 13.0,
-      "y": 4.0,
-      "width": 1.0,
-      "height": 1.0,
-      "rotation": 0.0
-    },
-    {
-      "id": 65,
-      "x": 14.0,
-      "y": 4.125,
-      "width": 1.0,
-      "height": 1.0,
-      "rotation": 0.0
-    },
-    {
-      "id": 66,
-      "x": 15.0,
-      "y": 4.375,
-      "width": 1.0,
-      "height": 1.0,
-      "rotation": 0.0
-    },
-    {
-      "id": 67,
-      "x": 16.0,
-      "y": 4.375,
-      "width": 1.0,
-      "height": 1.0,
-      "rotation": 0.0
-    },
-    {
-      "id": 68,
-      "x": 10.0,
-      "y": 4.5,
-      "width": 2.0,
-      "height": 1.0,
-      "rotation": 0.0
-    },
-    {
-      "id": 69,
-      "x": 9.0,
-      "y": 5.5,
-      "width": 1.0,
-      "height": 1.5,
-      "rotation": 0.0
-    },
-    {
-      "id": 70,
-      "x": 10.0,
-      "y": 5.5,
-      "width": 1.0,
-      "height": 1.5,
-      "rotation": 0.0
-    },
-    {
-      "id": 71,
-      "x": 11.0,
-      "y": 5.5,
-      "width": 1.0,
-      "height": 1.5,
-      "rotation": 0.0
+  "keys" : [
+    {
+      "height" : 1,
+      "id" : 0,
+      "rotation" : 0,
+      "width" : 1,
+      "x" : 0,
+      "y" : 0.375
+    },
+    {
+      "height" : 1,
+      "id" : 1,
+      "rotation" : 0,
+      "width" : 1,
+      "x" : 1,
+      "y" : 0.375
+    },
+    {
+      "height" : 1,
+      "id" : 2,
+      "rotation" : 0,
+      "width" : 1,
+      "x" : 2,
+      "y" : 0.125
+    },
+    {
+      "height" : 1,
+      "id" : 3,
+      "rotation" : 0,
+      "width" : 1,
+      "x" : 3,
+      "y" : 0
+    },
+    {
+      "height" : 1,
+      "id" : 4,
+      "rotation" : 0,
+      "width" : 1,
+      "x" : 4,
+      "y" : 0.125
+    },
+    {
+      "height" : 1,
+      "id" : 5,
+      "rotation" : 0,
+      "width" : 1,
+      "x" : 5,
+      "y" : 0.25
+    },
+    {
+      "height" : 1,
+      "id" : 6,
+      "rotation" : 0,
+      "width" : 1,
+      "x" : 6,
+      "y" : 0.25
+    },
+    {
+      "height" : 1,
+      "id" : 7,
+      "rotation" : 0,
+      "width" : 1,
+      "x" : 0,
+      "y" : 1.375
+    },
+    {
+      "height" : 1,
+      "id" : 8,
+      "rotation" : 0,
+      "width" : 1,
+      "x" : 1,
+      "y" : 1.375
+    },
+    {
+      "height" : 1,
+      "id" : 9,
+      "rotation" : 0,
+      "width" : 1,
+      "x" : 2,
+      "y" : 1.125
+    },
+    {
+      "height" : 1,
+      "id" : 10,
+      "rotation" : 0,
+      "width" : 1,
+      "x" : 3,
+      "y" : 1
+    },
+    {
+      "height" : 1,
+      "id" : 11,
+      "rotation" : 0,
+      "width" : 1,
+      "x" : 4,
+      "y" : 1.125
+    },
+    {
+      "height" : 1,
+      "id" : 12,
+      "rotation" : 0,
+      "width" : 1,
+      "x" : 5,
+      "y" : 1.25
+    },
+    {
+      "height" : 1,
+      "id" : 13,
+      "rotation" : 0,
+      "width" : 1,
+      "x" : 6,
+      "y" : 1.25
+    },
+    {
+      "height" : 1,
+      "id" : 14,
+      "rotation" : 0,
+      "width" : 1,
+      "x" : 0,
+      "y" : 2.375
+    },
+    {
+      "height" : 1,
+      "id" : 15,
+      "rotation" : 0,
+      "width" : 1,
+      "x" : 1,
+      "y" : 2.375
+    },
+    {
+      "height" : 1,
+      "id" : 16,
+      "rotation" : 0,
+      "width" : 1,
+      "x" : 2,
+      "y" : 2.125
+    },
+    {
+      "height" : 1,
+      "id" : 17,
+      "rotation" : 0,
+      "width" : 1,
+      "x" : 3,
+      "y" : 2
+    },
+    {
+      "height" : 1,
+      "id" : 18,
+      "rotation" : 0,
+      "width" : 1,
+      "x" : 4,
+      "y" : 2.125
+    },
+    {
+      "height" : 1,
+      "id" : 19,
+      "rotation" : 0,
+      "width" : 1,
+      "x" : 5,
+      "y" : 2.25
+    },
+    {
+      "height" : 1,
+      "id" : 20,
+      "rotation" : 0,
+      "width" : 1,
+      "x" : 6,
+      "y" : 2.25
+    },
+    {
+      "height" : 1,
+      "id" : 21,
+      "rotation" : 0,
+      "width" : 1,
+      "x" : 0,
+      "y" : 3.375
+    },
+    {
+      "height" : 1,
+      "id" : 22,
+      "rotation" : 0,
+      "width" : 1,
+      "x" : 1,
+      "y" : 3.375
+    },
+    {
+      "height" : 1,
+      "id" : 23,
+      "rotation" : 0,
+      "width" : 1,
+      "x" : 2,
+      "y" : 3.125
+    },
+    {
+      "height" : 1,
+      "id" : 24,
+      "rotation" : 0,
+      "width" : 1,
+      "x" : 3,
+      "y" : 3
+    },
+    {
+      "height" : 1,
+      "id" : 25,
+      "rotation" : 0,
+      "width" : 1,
+      "x" : 4,
+      "y" : 3.125
+    },
+    {
+      "height" : 1,
+      "id" : 26,
+      "rotation" : 0,
+      "width" : 1,
+      "x" : 5,
+      "y" : 3.25
+    },
+    {
+      "height" : 1,
+      "id" : 27,
+      "rotation" : 0,
+      "width" : 1,
+      "x" : 0,
+      "y" : 4.375
+    },
+    {
+      "height" : 1,
+      "id" : 28,
+      "rotation" : 0,
+      "width" : 1,
+      "x" : 1,
+      "y" : 4.375
+    },
+    {
+      "height" : 1,
+      "id" : 29,
+      "rotation" : 0,
+      "width" : 1,
+      "x" : 2,
+      "y" : 4.125
+    },
+    {
+      "height" : 1,
+      "id" : 30,
+      "rotation" : 0,
+      "width" : 1,
+      "x" : 3,
+      "y" : 4
+    },
+    {
+      "height" : 1,
+      "id" : 31,
+      "rotation" : 0,
+      "width" : 1,
+      "x" : 4,
+      "y" : 4.125
+    },
+    {
+      "height" : 1,
+      "id" : 32,
+      "rotation" : 0,
+      "width" : 2,
+      "x" : 5,
+      "y" : 4.5
+    },
+    {
+      "height" : 1.5,
+      "id" : 33,
+      "rotation" : 0,
+      "width" : 1,
+      "x" : 5,
+      "y" : 5.5
+    },
+    {
+      "height" : 1.5,
+      "id" : 34,
+      "rotation" : 0,
+      "width" : 1,
+      "x" : 6,
+      "y" : 5.5
+    },
+    {
+      "height" : 1.5,
+      "id" : 35,
+      "rotation" : 0,
+      "width" : 1,
+      "x" : 7,
+      "y" : 5.5
+    },
+    {
+      "height" : 1,
+      "id" : 36,
+      "rotation" : 0,
+      "width" : 1,
+      "x" : 10,
+      "y" : 0.25
+    },
+    {
+      "height" : 1,
+      "id" : 37,
+      "rotation" : 0,
+      "width" : 1,
+      "x" : 11,
+      "y" : 0.25
+    },
+    {
+      "height" : 1,
+      "id" : 38,
+      "rotation" : 0,
+      "width" : 1,
+      "x" : 12,
+      "y" : 0.125
+    },
+    {
+      "height" : 1,
+      "id" : 39,
+      "rotation" : 0,
+      "width" : 1,
+      "x" : 13,
+      "y" : 0
+    },
+    {
+      "height" : 1,
+      "id" : 40,
+      "rotation" : 0,
+      "width" : 1,
+      "x" : 14,
+      "y" : 0.125
+    },
+    {
+      "height" : 1,
+      "id" : 41,
+      "rotation" : 0,
+      "width" : 1,
+      "x" : 15,
+      "y" : 0.375
+    },
+    {
+      "height" : 1,
+      "id" : 42,
+      "rotation" : 0,
+      "width" : 1,
+      "x" : 16,
+      "y" : 0.375
+    },
+    {
+      "height" : 1,
+      "id" : 43,
+      "rotation" : 0,
+      "width" : 1,
+      "x" : 10,
+      "y" : 1.25
+    },
+    {
+      "height" : 1,
+      "id" : 44,
+      "rotation" : 0,
+      "width" : 1,
+      "x" : 11,
+      "y" : 1.25
+    },
+    {
+      "height" : 1,
+      "id" : 45,
+      "rotation" : 0,
+      "width" : 1,
+      "x" : 12,
+      "y" : 1.125
+    },
+    {
+      "height" : 1,
+      "id" : 46,
+      "rotation" : 0,
+      "width" : 1,
+      "x" : 13,
+      "y" : 1
+    },
+    {
+      "height" : 1,
+      "id" : 47,
+      "rotation" : 0,
+      "width" : 1,
+      "x" : 14,
+      "y" : 1.125
+    },
+    {
+      "height" : 1,
+      "id" : 48,
+      "rotation" : 0,
+      "width" : 1,
+      "x" : 15,
+      "y" : 1.375
+    },
+    {
+      "height" : 1,
+      "id" : 49,
+      "rotation" : 0,
+      "width" : 1,
+      "x" : 16,
+      "y" : 1.375
+    },
+    {
+      "height" : 1,
+      "id" : 50,
+      "rotation" : 0,
+      "width" : 1,
+      "x" : 10,
+      "y" : 2.25
+    },
+    {
+      "height" : 1,
+      "id" : 51,
+      "rotation" : 0,
+      "width" : 1,
+      "x" : 11,
+      "y" : 2.25
+    },
+    {
+      "height" : 1,
+      "id" : 52,
+      "rotation" : 0,
+      "width" : 1,
+      "x" : 12,
+      "y" : 2.125
+    },
+    {
+      "height" : 1,
+      "id" : 53,
+      "rotation" : 0,
+      "width" : 1,
+      "x" : 13,
+      "y" : 2
+    },
+    {
+      "height" : 1,
+      "id" : 54,
+      "rotation" : 0,
+      "width" : 1,
+      "x" : 14,
+      "y" : 2.125
+    },
+    {
+      "height" : 1,
+      "id" : 55,
+      "rotation" : 0,
+      "width" : 1,
+      "x" : 15,
+      "y" : 2.375
+    },
+    {
+      "height" : 1,
+      "id" : 56,
+      "rotation" : 0,
+      "width" : 1,
+      "x" : 16,
+      "y" : 2.375
+    },
+    {
+      "height" : 1,
+      "id" : 57,
+      "rotation" : 0,
+      "width" : 1,
+      "x" : 11,
+      "y" : 3.25
+    },
+    {
+      "height" : 1,
+      "id" : 58,
+      "rotation" : 0,
+      "width" : 1,
+      "x" : 12,
+      "y" : 3.125
+    },
+    {
+      "height" : 1,
+      "id" : 59,
+      "rotation" : 0,
+      "width" : 1,
+      "x" : 13,
+      "y" : 3
+    },
+    {
+      "height" : 1,
+      "id" : 60,
+      "rotation" : 0,
+      "width" : 1,
+      "x" : 14,
+      "y" : 3.125
+    },
+    {
+      "height" : 1,
+      "id" : 61,
+      "rotation" : 0,
+      "width" : 1,
+      "x" : 15,
+      "y" : 3.375
+    },
+    {
+      "height" : 1,
+      "id" : 62,
+      "rotation" : 0,
+      "width" : 1,
+      "x" : 16,
+      "y" : 3.375
+    },
+    {
+      "height" : 1,
+      "id" : 63,
+      "rotation" : 0,
+      "width" : 1,
+      "x" : 12,
+      "y" : 4.125
+    },
+    {
+      "height" : 1,
+      "id" : 64,
+      "rotation" : 0,
+      "width" : 1,
+      "x" : 13,
+      "y" : 4
+    },
+    {
+      "height" : 1,
+      "id" : 65,
+      "rotation" : 0,
+      "width" : 1,
+      "x" : 14,
+      "y" : 4.125
+    },
+    {
+      "height" : 1,
+      "id" : 66,
+      "rotation" : 0,
+      "width" : 1,
+      "x" : 15,
+      "y" : 4.375
+    },
+    {
+      "height" : 1,
+      "id" : 67,
+      "rotation" : 0,
+      "width" : 1,
+      "x" : 16,
+      "y" : 4.375
+    },
+    {
+      "height" : 1,
+      "id" : 68,
+      "rotation" : 0,
+      "width" : 2,
+      "x" : 10,
+      "y" : 4.5
+    },
+    {
+      "height" : 1.5,
+      "id" : 69,
+      "rotation" : 0,
+      "width" : 1,
+      "x" : 9,
+      "y" : 5.5
+    },
+    {
+      "height" : 1.5,
+      "id" : 70,
+      "rotation" : 0,
+      "width" : 1,
+      "x" : 10,
+      "y" : 5.5
+    },
+    {
+      "height" : 1.5,
+      "id" : 71,
+      "rotation" : 0,
+      "width" : 1,
+      "x" : 11,
+      "y" : 5.5
     }
   ],
-  "layers": [
+  "layers" : [
     {
-      "index": 0,
-      "title": "qwerty",
-      "bindings": [
+      "bindings" : [
         {
-          "kind": "mapped",
-          "tap": "Esc",
-          "hold": "",
-          "extra": "",
-          "color": "#FF0000"
+          "color" : "#FF0000",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "Esc"
         },
         {
-          "kind": "mapped",
-          "tap": "1 !",
-          "hold": "",
-          "extra": "",
-          "color": "#FFB900"
+          "color" : "#FFB900",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "1 !"
         },
         {
-          "kind": "mapped",
-          "tap": "2 @",
-          "hold": "",
-          "extra": "",
-          "color": "#FFB900"
+          "color" : "#FFB900",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "2 @"
         },
         {
-          "kind": "mapped",
-          "tap": "3 #",
-          "hold": "",
-          "extra": "",
-          "color": "#FFB900"
+          "color" : "#FFB900",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "3 #"
         },
         {
-          "kind": "mapped",
-          "tap": "4 $",
-          "hold": "",
-          "extra": "",
-          "color": "#FFB900"
+          "color" : "#FFB900",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "4 $"
         },
         {
-          "kind": "mapped",
-          "tap": "5 %",
-          "hold": "",
-          "extra": "",
-          "color": "#FFB900"
+          "color" : "#FFB900",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "5 %"
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "mapped",
-          "tap": "` ~",
-          "hold": "",
-          "extra": "",
-          "color": "#4DD3FF"
+          "color" : "#4DD3FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "` ~"
         },
         {
-          "kind": "mapped",
-          "tap": "Q",
-          "hold": "",
-          "extra": "",
-          "color": "#0075FF"
+          "color" : "#0075FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "Q"
         },
         {
-          "kind": "mapped",
-          "tap": "W",
-          "hold": "",
-          "extra": "",
-          "color": "#0075FF"
+          "color" : "#0075FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "W"
         },
         {
-          "kind": "mapped",
-          "tap": "E",
-          "hold": "",
-          "extra": "",
-          "color": "#0075FF"
+          "color" : "#0075FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "E"
         },
         {
-          "kind": "mapped",
-          "tap": "R",
-          "hold": "",
-          "extra": "",
-          "color": "#0075FF"
+          "color" : "#0075FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "R"
         },
         {
-          "kind": "mapped",
-          "tap": "T",
-          "hold": "",
-          "extra": "",
-          "color": "#0075FF"
+          "color" : "#0075FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "T"
         },
         {
-          "kind": "mapped",
-          "tap": "\\ |",
-          "hold": "",
-          "extra": "",
-          "color": "#4DD3FF"
+          "color" : "#4DD3FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "\\ |"
         },
         {
-          "kind": "mapped",
-          "tap": "⇥",
-          "hold": "Caps",
-          "extra": "",
-          "color": "#FFF500"
+          "color" : "#FFF500",
+          "extra" : "",
+          "hold" : "Caps",
+          "kind" : "mapped",
+          "tap" : "⇥"
         },
         {
-          "kind": "mapped",
-          "tap": "A",
-          "hold": "",
-          "extra": "",
-          "color": "#0075FF"
+          "color" : "#0075FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "A"
         },
         {
-          "kind": "mapped",
-          "tap": "S",
-          "hold": "",
-          "extra": "",
-          "color": "#0075FF"
+          "color" : "#0075FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "S"
         },
         {
-          "kind": "mapped",
-          "tap": "D",
-          "hold": "",
-          "extra": "",
-          "color": "#0075FF"
+          "color" : "#0075FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "D"
         },
         {
-          "kind": "mapped",
-          "tap": "F",
-          "hold": "",
-          "extra": "",
-          "color": "#0075FF"
+          "color" : "#0075FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "F"
         },
         {
-          "kind": "mapped",
-          "tap": "G",
-          "hold": "",
-          "extra": "",
-          "color": "#0075FF"
+          "color" : "#0075FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "G"
         },
         {
-          "kind": "mapped",
-          "tap": "[ {",
-          "hold": "",
-          "extra": "",
-          "color": "#4DD3FF"
+          "color" : "#4DD3FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "[ {"
         },
         {
-          "kind": "mapped",
-          "tap": "L⇧",
-          "hold": "",
-          "extra": "",
-          "color": "#00F0FF"
+          "color" : "#00F0FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "L⇧"
         },
         {
-          "kind": "mapped",
-          "tap": "Z",
-          "hold": "L⌃",
-          "extra": "",
-          "color": "#0075FF"
+          "color" : "#0075FF",
+          "extra" : "",
+          "hold" : "L⌃",
+          "kind" : "mapped",
+          "tap" : "Z"
         },
         {
-          "kind": "mapped",
-          "tap": "X",
-          "hold": "",
-          "extra": "",
-          "color": "#0075FF"
+          "color" : "#0075FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "X"
         },
         {
-          "kind": "mapped",
-          "tap": "C",
-          "hold": "",
-          "extra": "",
-          "color": "#0075FF"
+          "color" : "#0075FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "C"
         },
         {
-          "kind": "mapped",
-          "tap": "V",
-          "hold": "",
-          "extra": "",
-          "color": "#0075FF"
+          "color" : "#0075FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "V"
         },
         {
-          "kind": "mapped",
-          "tap": "B",
-          "hold": "",
-          "extra": "",
-          "color": "#0075FF"
+          "color" : "#0075FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "B"
         },
         {
-          "kind": "mapped",
-          "tap": "⌃S",
-          "hold": "L⌃",
-          "extra": "",
-          "color": "#FFF500"
+          "color" : "#FFF500",
+          "extra" : "",
+          "hold" : "L⌃",
+          "kind" : "mapped",
+          "tap" : "⌃S"
         },
         {
-          "kind": "mapped",
-          "tap": "L⌥",
-          "hold": "",
-          "extra": "",
-          "color": "#FFF500"
+          "color" : "#FFF500",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "L⌥"
         },
         {
-          "kind": "mapped",
-          "tap": "L⌘",
-          "hold": "",
-          "extra": "",
-          "color": "#FFF500"
+          "color" : "#FFF500",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "L⌘"
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "mapped",
-          "tap": "⌫",
-          "hold": "",
-          "extra": "",
-          "color": "#FF0000"
+          "color" : "#FF0000",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "⌫"
         },
         {
-          "kind": "mapped",
-          "tap": "Prev",
-          "hold": "⌃⌘Q",
-          "extra": "",
-          "color": "#FFF500"
+          "color" : "#FFF500",
+          "extra" : "",
+          "hold" : "⌃⌘Q",
+          "kind" : "mapped",
+          "tap" : "Prev"
         },
         {
-          "kind": "mapped",
-          "tap": "⇥",
-          "hold": "L⌘",
-          "extra": "",
-          "color": "#FFF500"
+          "color" : "#FFF500",
+          "extra" : "",
+          "hold" : "L⌘",
+          "kind" : "mapped",
+          "tap" : "⇥"
         },
         {
-          "kind": "mapped",
-          "tap": "Space",
-          "hold": "",
-          "extra": "",
-          "color": "#4DD3FF"
+          "color" : "#4DD3FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "Space"
         },
         {
-          "kind": "mapped",
-          "tap": "TO command",
-          "hold": "MO media",
-          "extra": "",
-          "color": "#5200CF"
+          "color" : "#5200CF",
+          "extra" : "",
+          "hold" : "MO media",
+          "kind" : "mapped",
+          "tap" : "TO command"
         },
         {
-          "kind": "mapped",
-          "tap": "Dictation",
-          "hold": "",
-          "extra": "",
-          "color": "#5200CF"
+          "color" : "#5200CF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "Dictation"
         },
         {
-          "kind": "mapped",
-          "tap": "6 ^",
-          "hold": "",
-          "extra": "",
-          "color": "#FFB900"
+          "color" : "#FFB900",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "6 ^"
         },
         {
-          "kind": "mapped",
-          "tap": "7 &",
-          "hold": "",
-          "extra": "",
-          "color": "#FFB900"
+          "color" : "#FFB900",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "7 &"
         },
         {
-          "kind": "mapped",
-          "tap": "8 *",
-          "hold": "",
-          "extra": "",
-          "color": "#FFB900"
+          "color" : "#FFB900",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "8 *"
         },
         {
-          "kind": "mapped",
-          "tap": "9 (",
-          "hold": "",
-          "extra": "",
-          "color": "#FFB900"
+          "color" : "#FFB900",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "9 ("
         },
         {
-          "kind": "mapped",
-          "tap": "0 )",
-          "hold": "",
-          "extra": "",
-          "color": "#FFB900"
+          "color" : "#FFB900",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "0 )"
         },
         {
-          "kind": "mapped",
-          "tap": "⇧ 📸",
-          "hold": "",
-          "extra": "⇧⌘4",
-          "color": "#00F0FF"
+          "color" : "#00F0FF",
+          "extra" : "⇧⌘4",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "⇧ 📸"
         },
         {
-          "kind": "mapped",
-          "tap": "= +",
-          "hold": "",
-          "extra": "",
-          "color": "#4DD3FF"
+          "color" : "#4DD3FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "= +"
         },
         {
-          "kind": "mapped",
-          "tap": "Y",
-          "hold": "",
-          "extra": "",
-          "color": "#0075FF"
+          "color" : "#0075FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "Y"
         },
         {
-          "kind": "mapped",
-          "tap": "U",
-          "hold": "",
-          "extra": "",
-          "color": "#0075FF"
+          "color" : "#0075FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "U"
         },
         {
-          "kind": "mapped",
-          "tap": "I",
-          "hold": "",
-          "extra": "",
-          "color": "#0075FF"
+          "color" : "#0075FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "I"
         },
         {
-          "kind": "mapped",
-          "tap": "O",
-          "hold": "",
-          "extra": "",
-          "color": "#0075FF"
+          "color" : "#0075FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "O"
         },
         {
-          "kind": "mapped",
-          "tap": "P",
-          "hold": "",
-          "extra": "",
-          "color": "#0075FF"
+          "color" : "#0075FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "P"
         },
         {
-          "kind": "mapped",
-          "tap": "- _",
-          "hold": "",
-          "extra": "",
-          "color": "#4DD3FF"
+          "color" : "#4DD3FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "- _"
         },
         {
-          "kind": "mapped",
-          "tap": "] }",
-          "hold": "",
-          "extra": "",
-          "color": "#4DD3FF"
+          "color" : "#4DD3FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "] }"
         },
         {
-          "kind": "mapped",
-          "tap": "H",
-          "hold": "",
-          "extra": "",
-          "color": "#0075FF"
+          "color" : "#0075FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "H"
         },
         {
-          "kind": "mapped",
-          "tap": "J",
-          "hold": "",
-          "extra": "",
-          "color": "#0075FF"
+          "color" : "#0075FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "J"
         },
         {
-          "kind": "mapped",
-          "tap": "K",
-          "hold": "",
-          "extra": "",
-          "color": "#0075FF"
+          "color" : "#0075FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "K"
         },
         {
-          "kind": "mapped",
-          "tap": "L",
-          "hold": "",
-          "extra": "",
-          "color": "#0075FF"
+          "color" : "#0075FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "L"
         },
         {
-          "kind": "mapped",
-          "tap": "; :",
-          "hold": "",
-          "extra": "",
-          "color": "#4DD3FF"
+          "color" : "#4DD3FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "; :"
         },
         {
-          "kind": "mapped",
-          "tap": "' \"",
-          "hold": "",
-          "extra": "",
-          "color": "#4DD3FF"
+          "color" : "#4DD3FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "' \""
         },
         {
-          "kind": "mapped",
-          "tap": "N",
-          "hold": "",
-          "extra": "",
-          "color": "#0075FF"
+          "color" : "#0075FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "N"
         },
         {
-          "kind": "mapped",
-          "tap": "M",
-          "hold": "",
-          "extra": "",
-          "color": "#0075FF"
+          "color" : "#0075FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "M"
         },
         {
-          "kind": "mapped",
-          "tap": ", :",
-          "hold": "",
-          "extra": "",
-          "color": "#4DD3FF"
+          "color" : "#4DD3FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : ", :"
         },
         {
-          "kind": "mapped",
-          "tap": ". >",
-          "hold": "",
-          "extra": "",
-          "color": "#4DD3FF"
+          "color" : "#4DD3FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : ". >"
         },
         {
-          "kind": "mapped",
-          "tap": "/ ?",
-          "hold": "",
-          "extra": "",
-          "color": "#4DD3FF"
+          "color" : "#4DD3FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "\/ ?"
         },
         {
-          "kind": "mapped",
-          "tap": "R⇧",
-          "hold": "",
-          "extra": "",
-          "color": "#00F0FF"
+          "color" : "#00F0FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "R⇧"
         },
         {
-          "kind": "mapped",
-          "tap": "Space",
-          "hold": "",
-          "extra": "",
-          "color": "#4DD3FF"
+          "color" : "#4DD3FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "Space"
         },
         {
-          "kind": "mapped",
-          "tap": "←",
-          "hold": "",
-          "extra": "",
-          "color": "#5200CF"
+          "color" : "#5200CF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "←"
         },
         {
-          "kind": "mapped",
-          "tap": "↓",
-          "hold": "",
-          "extra": "",
-          "color": "#5200CF"
+          "color" : "#5200CF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "↓"
         },
         {
-          "kind": "mapped",
-          "tap": "↑",
-          "hold": "",
-          "extra": "",
-          "color": "#5200CF"
+          "color" : "#5200CF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "↑"
         },
         {
-          "kind": "mapped",
-          "tap": "→",
-          "hold": "",
-          "extra": "",
-          "color": "#5200CF"
+          "color" : "#5200CF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "→"
         },
         {
-          "kind": "mapped",
-          "tap": "Next",
-          "hold": "Play",
-          "extra": "",
-          "color": "#FFF500"
+          "color" : "#FFF500",
+          "extra" : "",
+          "hold" : "Play",
+          "kind" : "mapped",
+          "tap" : "Next"
         },
         {
-          "kind": "mapped",
-          "tap": "TO cs2",
-          "hold": "",
-          "extra": "",
-          "color": "#37CE00"
+          "color" : "#37CE00",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "TO cs2"
         },
         {
-          "kind": "mapped",
-          "tap": "⌘⇥",
-          "hold": "MO numpad",
-          "extra": "TO numpad",
-          "color": "#5200CF"
+          "color" : "#5200CF",
+          "extra" : "TO mouse",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "TO numpad"
         },
         {
-          "kind": "mapped",
-          "tap": "⏎",
-          "hold": "",
-          "extra": "",
-          "color": "#0075FF"
+          "color" : "#0075FF",
+          "extra" : "",
+          "hold" : "MO numpad",
+          "kind" : "mapped",
+          "tap" : "⏎"
         }
-      ]
+      ],
+      "index" : 0,
+      "title" : "qwerty"
     },
     {
-      "index": 1,
-      "title": "command",
-      "bindings": [
+      "bindings" : [
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "mapped",
-          "tap": "Bootloader",
-          "hold": "",
-          "extra": "",
-          "color": "#FF0000"
+          "color" : "#FF0000",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "Bootloader"
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "mapped",
-          "tap": "TO numpad",
-          "hold": "",
-          "extra": "",
-          "color": "#0075FF"
+          "color" : "#0075FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "TO numpad"
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "mapped",
-          "tap": "TO qwerty",
-          "hold": "",
-          "extra": "",
-          "color": "#FFF500"
+          "color" : "#FFF500",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "TO qwerty"
         },
         {
-          "kind": "mapped",
-          "tap": "TO dvorak",
-          "hold": "",
-          "extra": "",
-          "color": "#FFF500"
+          "color" : "#FFF500",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "TO dvorak"
         },
         {
-          "kind": "mapped",
-          "tap": "TO media",
-          "hold": "",
-          "extra": "",
-          "color": "#0075FF"
+          "color" : "#0075FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "TO media"
         },
         {
-          "kind": "mapped",
-          "tap": "TO mouse",
-          "hold": "",
-          "extra": "",
-          "color": "#FF0000"
+          "color" : "#FF0000",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "TO mouse"
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "mapped",
-          "tap": "TO cs2",
-          "hold": "",
-          "extra": "",
-          "color": "#37CE00"
+          "color" : "#37CE00",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "TO cs2"
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": "",
-          "color": "#FFFB7F"
+          "color" : "#FFFB7F",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "mapped",
-          "tap": "Dictation",
-          "hold": "",
-          "extra": "",
-          "color": "#FFF500"
+          "color" : "#FFF500",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "Dictation"
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "mapped",
-          "tap": "Indicator toggle",
-          "hold": "",
-          "extra": "",
-          "color": "#5200CF"
+          "color" : "#5200CF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "Indicator toggle"
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         }
-      ]
+      ],
+      "index" : 1,
+      "title" : "command"
     },
     {
-      "index": 2,
-      "title": "media",
-      "bindings": [
+      "bindings" : [
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "mapped",
-          "tap": "Brightness down",
-          "hold": "",
-          "extra": "",
-          "color": "#FFF500"
+          "color" : "#FFF500",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "Brightness down"
         },
         {
-          "kind": "mapped",
-          "tap": "Brightness up",
-          "hold": "",
-          "extra": "",
-          "color": "#FFF500"
+          "color" : "#FFF500",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "Brightness up"
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "mapped",
-          "tap": "Prev",
-          "hold": "",
-          "extra": "",
-          "color": "#1EA2CE"
+          "color" : "#1EA2CE",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "Prev"
         },
         {
-          "kind": "mapped",
-          "tap": "Play",
-          "hold": "",
-          "extra": "",
-          "color": "#CCC51D"
+          "color" : "#CCC51D",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "Play"
         },
         {
-          "kind": "mapped",
-          "tap": "Next",
-          "hold": "",
-          "extra": "",
-          "color": "#1EA2CE"
+          "color" : "#1EA2CE",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "Next"
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "mapped",
-          "tap": "Volume down",
-          "hold": "",
-          "extra": "",
-          "color": "#37CE00"
+          "color" : "#37CE00",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "Volume down"
         },
         {
-          "kind": "mapped",
-          "tap": "Volume up",
-          "hold": "",
-          "extra": "",
-          "color": "#37CE00"
+          "color" : "#37CE00",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "Volume up"
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "mapped",
-          "tap": "Brightness -",
-          "hold": "",
-          "extra": "",
-          "color": "#CCC51D"
+          "color" : "#CCC51D",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "Brightness -"
         },
         {
-          "kind": "mapped",
-          "tap": "Saturation -",
-          "hold": "",
-          "extra": "",
-          "color": "#1D44CC"
+          "color" : "#1D44CC",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "Saturation -"
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "mapped",
-          "tap": "TO qwerty",
-          "hold": "",
-          "extra": "TO command",
-          "color": "#5200CF"
+          "color" : "#5200CF",
+          "extra" : "TO command",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "TO qwerty"
         },
         {
-          "kind": "mapped",
-          "tap": "Saturation +",
-          "hold": "",
-          "extra": "",
-          "color": "#1D44CC"
+          "color" : "#1D44CC",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "Saturation +"
         },
         {
-          "kind": "mapped",
-          "tap": "Brightness +",
-          "hold": "",
-          "extra": "",
-          "color": "#CCC51D"
+          "color" : "#CCC51D",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "Brightness +"
         }
-      ]
+      ],
+      "index" : 2,
+      "title" : "media"
     },
     {
-      "index": 3,
-      "title": "mouse",
-      "bindings": [
+      "bindings" : [
         {
-          "kind": "mapped",
-          "tap": "Audio toggle",
-          "hold": "",
-          "extra": ""
+          "color" : "#CC1D73",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "Audio toggle"
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "mapped",
-          "tap": "Music toggle",
-          "hold": "",
-          "extra": ""
+          "color" : "#CC1D73",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "Music toggle"
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "mapped",
-          "tap": "Move up",
-          "hold": "",
-          "extra": ""
+          "color" : "#E74BF8",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "Move up"
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "mapped",
-          "tap": "Music next",
-          "hold": "",
-          "extra": ""
+          "color" : "#CC1D73",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "Music next"
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "mapped",
-          "tap": "Move left",
-          "hold": "",
-          "extra": ""
+          "color" : "#E74BF8",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "Move left"
         },
         {
-          "kind": "mapped",
-          "tap": "Move down",
-          "hold": "",
-          "extra": ""
+          "color" : "#E74BF8",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "Move down"
         },
         {
-          "kind": "mapped",
-          "tap": "Move right",
-          "hold": "",
-          "extra": ""
+          "color" : "#E74BF8",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "Move right"
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "mapped",
-          "tap": "TO command",
-          "hold": "",
-          "extra": ""
+          "color" : "#CC1D73",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "TO command"
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "mapped",
-          "tap": "⌃Wheel Up",
-          "hold": "",
-          "extra": ""
+          "color" : "#FFFB95",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "⌃Wheel Up"
         },
         {
-          "kind": "mapped",
-          "tap": "Wheel Down",
-          "hold": "",
-          "extra": ""
+          "color" : "#5FF49C",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "Wheel Down"
         },
         {
-          "kind": "mapped",
-          "tap": "Wheel Up",
-          "hold": "",
-          "extra": ""
+          "color" : "#5FF49C",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "Wheel Up"
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "mapped",
-          "tap": "⌃Wheel Down",
-          "hold": "",
-          "extra": ""
+          "color" : "#FFFB95",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "⌃Wheel Down"
         },
         {
-          "kind": "mapped",
-          "tap": "Left click",
-          "hold": "",
-          "extra": ""
+          "color" : "#F171FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "Left click"
         },
         {
-          "kind": "mapped",
-          "tap": "Right click",
-          "hold": "",
-          "extra": ""
+          "color" : "#F171FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "Right click"
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "mapped",
-          "tap": "Play",
-          "hold": "",
-          "extra": ""
+          "color" : "#FF8A00",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "Play"
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "mapped",
-          "tap": "Prev",
-          "hold": "",
-          "extra": ""
+          "color" : "#0040FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "Prev"
         },
         {
-          "kind": "mapped",
-          "tap": "Next",
-          "hold": "",
-          "extra": ""
+          "color" : "#0040FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "Next"
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "mapped",
-          "tap": "Volume up",
-          "hold": "",
-          "extra": ""
+          "color" : "#0040FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "Volume up"
         },
         {
-          "kind": "mapped",
-          "tap": "Volume down",
-          "hold": "",
-          "extra": ""
+          "color" : "#0040FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "Volume down"
         },
         {
-          "kind": "mapped",
-          "tap": "Mute",
-          "hold": "",
-          "extra": ""
+          "color" : "#FF8A00",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "Mute"
         },
         {
-          "kind": "mapped",
-          "tap": "Brightness down",
-          "hold": "",
-          "extra": ""
+          "color" : "#FFFB95",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "Brightness down"
         },
         {
-          "kind": "mapped",
-          "tap": "Brightness up",
-          "hold": "",
-          "extra": ""
+          "color" : "#FFFB95",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "Brightness up"
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "mapped",
-          "tap": "TO command",
-          "hold": "",
-          "extra": ""
+          "color" : "#721DCC",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "TO qwerty"
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "mapped",
-          "tap": "WWW Back",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         }
-      ]
+      ],
+      "index" : 3,
+      "title" : "mouse"
     },
     {
-      "index": 4,
-      "title": "numpad",
-      "bindings": [
+      "bindings" : [
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "mapped",
-          "tap": "(",
-          "hold": "",
-          "extra": "",
-          "color": "#5200CF"
+          "color" : "#5200CF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "("
         },
         {
-          "kind": "mapped",
-          "tap": ")",
-          "hold": "",
-          "extra": "",
-          "color": "#5200CF"
+          "color" : "#5200CF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : ")"
         },
         {
-          "kind": "mapped",
-          "tap": "=",
-          "hold": "",
-          "extra": "",
-          "color": "#FF0000"
+          "color" : "#FF0000",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "="
         },
         {
-          "kind": "mapped",
-          "tap": "/",
-          "hold": "",
-          "extra": "",
-          "color": "#FFFCB2"
+          "color" : "#FFFCB2",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "\/"
         },
         {
-          "kind": "mapped",
-          "tap": "*",
-          "hold": "",
-          "extra": "",
-          "color": "#FFFCB2"
+          "color" : "#FFFCB2",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "*"
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "mapped",
-          "tap": "7",
-          "hold": "",
-          "extra": "",
-          "color": "#37CE00"
+          "color" : "#37CE00",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "7"
         },
         {
-          "kind": "mapped",
-          "tap": "8",
-          "hold": "",
-          "extra": "",
-          "color": "#37CE00"
+          "color" : "#37CE00",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "8"
         },
         {
-          "kind": "mapped",
-          "tap": "9",
-          "hold": "",
-          "extra": "",
-          "color": "#37CE00"
+          "color" : "#37CE00",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "9"
         },
         {
-          "kind": "mapped",
-          "tap": "+",
-          "hold": "",
-          "extra": "",
-          "color": "#FFFCB2"
+          "color" : "#FFFCB2",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "+"
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "mapped",
-          "tap": "%",
-          "hold": "",
-          "extra": "",
-          "color": "#4DD3FF"
+          "color" : "#4DD3FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "%"
         },
         {
-          "kind": "mapped",
-          "tap": "4",
-          "hold": "",
-          "extra": "",
-          "color": "#37CE00"
+          "color" : "#37CE00",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "4"
         },
         {
-          "kind": "mapped",
-          "tap": "5",
-          "hold": "",
-          "extra": "",
-          "color": "#37CE00"
+          "color" : "#37CE00",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "5"
         },
         {
-          "kind": "mapped",
-          "tap": "6",
-          "hold": "",
-          "extra": "",
-          "color": "#37CE00"
+          "color" : "#37CE00",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "6"
         },
         {
-          "kind": "mapped",
-          "tap": "-",
-          "hold": "",
-          "extra": "",
-          "color": "#FFFCB2"
+          "color" : "#FFFCB2",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "-"
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "mapped",
-          "tap": "$",
-          "hold": "",
-          "extra": "",
-          "color": "#4DD3FF"
+          "color" : "#4DD3FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "$"
         },
         {
-          "kind": "mapped",
-          "tap": "1",
-          "hold": "",
-          "extra": "",
-          "color": "#37CE00"
+          "color" : "#37CE00",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "1"
         },
         {
-          "kind": "mapped",
-          "tap": "2",
-          "hold": "",
-          "extra": "",
-          "color": "#37CE00"
+          "color" : "#37CE00",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "2"
         },
         {
-          "kind": "mapped",
-          "tap": "3",
-          "hold": "",
-          "extra": "",
-          "color": "#37CE00"
+          "color" : "#37CE00",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "3"
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "mapped",
-          "tap": ",",
-          "hold": "",
-          "extra": "",
-          "color": "#FFFCB2"
+          "color" : "#FFFCB2",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : ","
         },
         {
-          "kind": "mapped",
-          "tap": "0",
-          "hold": "",
-          "extra": "",
-          "color": "#37CE00"
+          "color" : "#37CE00",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "0"
         },
         {
-          "kind": "mapped",
-          "tap": ".",
-          "hold": "",
-          "extra": "",
-          "color": "#FFFCB2"
+          "color" : "#FFFCB2",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "."
         },
         {
-          "kind": "mapped",
-          "tap": "⏎",
-          "hold": "",
-          "extra": "",
-          "color": "#0075FF"
+          "color" : "#0075FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "⏎"
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "mapped",
-          "tap": "TO qwerty",
-          "hold": "",
-          "extra": "",
-          "color": "#5200CF"
+          "color" : "#5200CF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "TO qwerty"
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         }
-      ]
+      ],
+      "index" : 4,
+      "title" : "numpad"
     },
     {
-      "index": 5,
-      "title": "cs2",
-      "bindings": [
+      "bindings" : [
         {
-          "kind": "mapped",
-          "tap": "Esc",
-          "hold": "",
-          "extra": "",
-          "color": "#FF0000"
+          "color" : "#FF0000",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "Esc"
         },
         {
-          "kind": "mapped",
-          "tap": "1",
-          "hold": "F1",
-          "extra": "",
-          "color": "#FFB900"
+          "color" : "#FFB900",
+          "extra" : "",
+          "hold" : "F1",
+          "kind" : "mapped",
+          "tap" : "1"
         },
         {
-          "kind": "mapped",
-          "tap": "2",
-          "hold": "F2",
-          "extra": "",
-          "color": "#FFB900"
+          "color" : "#FFB900",
+          "extra" : "",
+          "hold" : "F2",
+          "kind" : "mapped",
+          "tap" : "2"
         },
         {
-          "kind": "mapped",
-          "tap": "3",
-          "hold": "F3",
-          "extra": "",
-          "color": "#FFB900"
+          "color" : "#FFB900",
+          "extra" : "",
+          "hold" : "F3",
+          "kind" : "mapped",
+          "tap" : "3"
         },
         {
-          "kind": "mapped",
-          "tap": "4",
-          "hold": "F4",
-          "extra": "",
-          "color": "#FFB900"
+          "color" : "#FFB900",
+          "extra" : "",
+          "hold" : "F4",
+          "kind" : "mapped",
+          "tap" : "4"
         },
         {
-          "kind": "mapped",
-          "tap": "5",
-          "hold": "F5",
-          "extra": "",
-          "color": "#FFB900"
+          "color" : "#FFB900",
+          "extra" : "",
+          "hold" : "F5",
+          "kind" : "mapped",
+          "tap" : "5"
         },
         {
-          "kind": "mapped",
-          "tap": "`",
-          "hold": "",
-          "extra": "",
-          "color": "#4DD3FF"
+          "color" : "#4DD3FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "`"
         },
         {
-          "kind": "mapped",
-          "tap": "H",
-          "hold": "",
-          "extra": "",
-          "color": "#4DD3FF"
+          "color" : "#4DD3FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "H"
         },
         {
-          "kind": "mapped",
-          "tap": "Q",
-          "hold": "",
-          "extra": "",
-          "color": "#4DD3FF"
+          "color" : "#4DD3FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "Q"
         },
         {
-          "kind": "mapped",
-          "tap": "W",
-          "hold": "",
-          "extra": "",
-          "color": "#0075FF"
+          "color" : "#0040FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "W"
         },
         {
-          "kind": "mapped",
-          "tap": "E",
-          "hold": "",
-          "extra": "",
-          "color": "#4DD3FF"
+          "color" : "#4DD3FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "E"
         },
         {
-          "kind": "mapped",
-          "tap": "R",
-          "hold": "",
-          "extra": "",
-          "color": "#4DD3FF"
+          "color" : "#4DD3FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "R"
         },
         {
-          "kind": "mapped",
-          "tap": "T",
-          "hold": "",
-          "extra": "",
-          "color": "#4DD3FF"
+          "color" : "#4DD3FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "T"
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "mapped",
-          "tap": "L⌃",
-          "hold": "",
-          "extra": "",
-          "color": "#FFFCB2"
+          "color" : "#FFFB95",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "L⇧"
         },
         {
-          "kind": "mapped",
-          "tap": "A",
-          "hold": "",
-          "extra": "",
-          "color": "#0075FF"
+          "color" : "#0040FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "A"
         },
         {
-          "kind": "mapped",
-          "tap": "S",
-          "hold": "",
-          "extra": "",
-          "color": "#0075FF"
+          "color" : "#0040FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "S"
         },
         {
-          "kind": "mapped",
-          "tap": "D",
-          "hold": "",
-          "extra": "",
-          "color": "#0075FF"
+          "color" : "#0040FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "D"
         },
         {
-          "kind": "mapped",
-          "tap": "F",
-          "hold": "",
-          "extra": "",
-          "color": "#4DD3FF"
+          "color" : "#4DD3FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "F"
         },
         {
-          "kind": "mapped",
-          "tap": "G",
-          "hold": "",
-          "extra": "",
-          "color": "#4DD3FF"
+          "color" : "#FF8A00",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "G"
         },
         {
-          "kind": "mapped",
-          "tap": "B",
-          "hold": "",
-          "extra": "",
-          "color": "#5FF49C"
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "mapped",
-          "tap": "L⇧",
-          "hold": "",
-          "extra": "",
-          "color": "#FFFCB2"
+          "color" : "#FFFB95",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "L⌃"
         },
         {
-          "kind": "mapped",
-          "tap": "Z",
-          "hold": "",
-          "extra": "",
-          "color": "#4DD3FF"
+          "color" : "#EE4DFF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "Z"
         },
         {
-          "kind": "mapped",
-          "tap": "X",
-          "hold": "",
-          "extra": "",
-          "color": "#4DD3FF"
+          "color" : "#EE4DFF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "N"
         },
         {
-          "kind": "mapped",
-          "tap": "C",
-          "hold": "",
-          "extra": "",
-          "color": "#4DD3FF"
+          "color" : "#EE4DFF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "C"
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "color" : "#F171FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "V"
         },
         {
-          "kind": "mapped",
-          "tap": "V",
-          "hold": "",
-          "extra": "",
-          "color": "#4DD3FF"
+          "color" : "#0EB554",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "B"
         },
         {
-          "kind": "mapped",
-          "tap": "L⌃",
-          "hold": "",
-          "extra": "",
-          "color": "#FFFCB2"
+          "color" : "#FFFB95",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "L⌃"
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "mapped",
-          "tap": "X",
-          "hold": "",
-          "extra": "",
-          "color": "#4DD3FF"
+          "color" : "#4DD3FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "X"
         },
         {
-          "kind": "mapped",
-          "tap": "Space",
-          "hold": "",
-          "extra": "",
-          "color": "#4DD3FF"
+          "color" : "#4DD3FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "Space"
         },
         {
-          "kind": "mapped",
-          "tap": "⇥",
-          "hold": "",
-          "extra": "",
-          "color": "#1EA2CE"
+          "color" : "#1EA2CE",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "⇥"
         },
         {
-          "kind": "mapped",
-          "tap": "⇥",
-          "hold": "",
-          "extra": "",
-          "color": "#1EA2CE"
+          "color" : "#1EA2CE",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "⇥"
         },
         {
-          "kind": "mapped",
-          "tap": "⌥⇥",
-          "hold": "",
-          "extra": "",
-          "color": "#FF0000"
+          "color" : "#FF0000",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "⌥⇥"
         },
         {
-          "kind": "mapped",
-          "tap": "L⌥",
-          "hold": "",
-          "extra": "",
-          "color": "#4DD3FF"
+          "color" : "#4DD3FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "L⌥"
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "mapped",
-          "tap": "F6",
-          "hold": "",
-          "extra": "",
-          "color": "#FFFCB2"
+          "color" : "#FFFCB2",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "F6"
         },
         {
-          "kind": "mapped",
-          "tap": "F7",
-          "hold": "",
-          "extra": "",
-          "color": "#FFFCB2"
+          "color" : "#FFFCB2",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "F7"
         },
         {
-          "kind": "mapped",
-          "tap": "F8",
-          "hold": "",
-          "extra": "",
-          "color": "#FFFCB2"
+          "color" : "#FFFCB2",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "F8"
         },
         {
-          "kind": "mapped",
-          "tap": "F9",
-          "hold": "",
-          "extra": "",
-          "color": "#FFFCB2"
+          "color" : "#FFFCB2",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "F9"
         },
         {
-          "kind": "mapped",
-          "tap": "F10",
-          "hold": "",
-          "extra": "",
-          "color": "#FFFCB2"
+          "color" : "#FFFCB2",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "F10"
         },
         {
-          "kind": "mapped",
-          "tap": "F11",
-          "hold": "",
-          "extra": "",
-          "color": "#FFF500"
+          "color" : "#FFF500",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "F11"
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "mapped",
-          "tap": "7",
-          "hold": "",
-          "extra": "",
-          "color": "#FFF500"
+          "color" : "#FFF500",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "7"
         },
         {
-          "kind": "mapped",
-          "tap": "8",
-          "hold": "",
-          "extra": "",
-          "color": "#FFF500"
+          "color" : "#FFF500",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "8"
         },
         {
-          "kind": "mapped",
-          "tap": "9",
-          "hold": "",
-          "extra": "",
-          "color": "#FFF500"
+          "color" : "#FFF500",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "9"
         },
         {
-          "kind": "mapped",
-          "tap": "*",
-          "hold": "",
-          "extra": "",
-          "color": "#5200CF"
+          "color" : "#5200CF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "*"
         },
         {
-          "kind": "mapped",
-          "tap": "F12",
-          "hold": "",
-          "extra": "",
-          "color": "#FFFCB2"
+          "color" : "#FFFCB2",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "F12"
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "mapped",
-          "tap": "4",
-          "hold": "",
-          "extra": "",
-          "color": "#FFF500"
+          "color" : "#FFF500",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "4"
         },
         {
-          "kind": "mapped",
-          "tap": "5",
-          "hold": "",
-          "extra": "",
-          "color": "#FFF500"
+          "color" : "#FFF500",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "5"
         },
         {
-          "kind": "mapped",
-          "tap": "6",
-          "hold": "",
-          "extra": "",
-          "color": "#FFF500"
+          "color" : "#FFF500",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "6"
         },
         {
-          "kind": "mapped",
-          "tap": "+",
-          "hold": "",
-          "extra": "",
-          "color": "#5200CF"
+          "color" : "#5200CF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "+"
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "mapped",
-          "tap": "1",
-          "hold": "",
-          "extra": "",
-          "color": "#FFF500"
+          "color" : "#FFF500",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "1"
         },
         {
-          "kind": "mapped",
-          "tap": "2",
-          "hold": "",
-          "extra": "",
-          "color": "#FFF500"
+          "color" : "#FFF500",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "2"
         },
         {
-          "kind": "mapped",
-          "tap": "3",
-          "hold": "",
-          "extra": "",
-          "color": "#FFF500"
+          "color" : "#FFF500",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "3"
         },
         {
-          "kind": "mapped",
-          "tap": "\\",
-          "hold": "",
-          "extra": "",
-          "color": "#5200CF"
+          "color" : "#5200CF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "\\"
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "mapped",
-          "tap": ".",
-          "hold": "",
-          "extra": "",
-          "color": "#4DD3FF"
+          "color" : "#4DD3FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "."
         },
         {
-          "kind": "mapped",
-          "tap": "0",
-          "hold": "",
-          "extra": "",
-          "color": "#FFF500"
+          "color" : "#FFF500",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "0"
         },
         {
-          "kind": "mapped",
-          "tap": "=",
-          "hold": "",
-          "extra": "",
-          "color": "#5200CF"
+          "color" : "#5200CF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "="
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "mapped",
-          "tap": "TO qwerty",
-          "hold": "",
-          "extra": "",
-          "color": "#5200CF"
+          "color" : "#5200CF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "TO qwerty"
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         },
         {
-          "kind": "disabled",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "disabled",
+          "tap" : ""
         }
-      ]
+      ],
+      "index" : 5,
+      "title" : "cs2"
     },
     {
-      "index": 6,
-      "title": "dvorak",
-      "bindings": [
+      "bindings" : [
         {
-          "kind": "mapped",
-          "tap": "`",
-          "hold": "",
-          "extra": "",
-          "color": "#FFB900"
+          "color" : "#FFB900",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "`"
         },
         {
-          "kind": "mapped",
-          "tap": "1",
-          "hold": "",
-          "extra": "",
-          "color": "#0075FF"
+          "color" : "#0075FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "1"
         },
         {
-          "kind": "mapped",
-          "tap": "2",
-          "hold": "",
-          "extra": "",
-          "color": "#0075FF"
+          "color" : "#0075FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "2"
         },
         {
-          "kind": "mapped",
-          "tap": "3",
-          "hold": "",
-          "extra": "",
-          "color": "#0075FF"
+          "color" : "#0075FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "3"
         },
         {
-          "kind": "mapped",
-          "tap": "4",
-          "hold": "",
-          "extra": "",
-          "color": "#0075FF"
+          "color" : "#0075FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "4"
         },
         {
-          "kind": "mapped",
-          "tap": "5",
-          "hold": "",
-          "extra": "",
-          "color": "#0075FF"
+          "color" : "#0075FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "5"
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "mapped",
-          "tap": "Caps",
-          "hold": "",
-          "extra": "",
-          "color": "#0075FF"
+          "color" : "#0075FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "Caps"
         },
         {
-          "kind": "mapped",
-          "tap": ";",
-          "hold": "",
-          "extra": "",
-          "color": "#37CE00"
+          "color" : "#37CE00",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : ";"
         },
         {
-          "kind": "mapped",
-          "tap": ",",
-          "hold": "",
-          "extra": "",
-          "color": "#37CE00"
+          "color" : "#37CE00",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : ","
         },
         {
-          "kind": "mapped",
-          "tap": ".",
-          "hold": "",
-          "extra": "",
-          "color": "#37CE00"
+          "color" : "#37CE00",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "."
         },
         {
-          "kind": "mapped",
-          "tap": "P",
-          "hold": "",
-          "extra": "",
-          "color": "#37CE00"
+          "color" : "#37CE00",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "P"
         },
         {
-          "kind": "mapped",
-          "tap": "Y",
-          "hold": "",
-          "extra": "",
-          "color": "#37CE00"
+          "color" : "#37CE00",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "Y"
         },
         {
-          "kind": "mapped",
-          "tap": "'",
-          "hold": "",
-          "extra": "",
-          "color": "#FFF500"
+          "color" : "#FFF500",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "'"
         },
         {
-          "kind": "mapped",
-          "tap": "⇥",
-          "hold": "",
-          "extra": "",
-          "color": "#00F0FF"
+          "color" : "#00F0FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "⇥"
         },
         {
-          "kind": "mapped",
-          "tap": "A",
-          "hold": "",
-          "extra": "",
-          "color": "#37CE00"
+          "color" : "#37CE00",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "A"
         },
         {
-          "kind": "mapped",
-          "tap": "O",
-          "hold": "",
-          "extra": "",
-          "color": "#37CE00"
+          "color" : "#37CE00",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "O"
         },
         {
-          "kind": "mapped",
-          "tap": "E",
-          "hold": "",
-          "extra": "",
-          "color": "#37CE00"
+          "color" : "#37CE00",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "E"
         },
         {
-          "kind": "mapped",
-          "tap": "U",
-          "hold": "",
-          "extra": "",
-          "color": "#37CE00"
+          "color" : "#37CE00",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "U"
         },
         {
-          "kind": "mapped",
-          "tap": "I",
-          "hold": "",
-          "extra": "",
-          "color": "#37CE00"
+          "color" : "#37CE00",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "I"
         },
         {
-          "kind": "mapped",
-          "tap": "F11",
-          "hold": "",
-          "extra": "",
-          "color": "#1D44CC"
+          "color" : "#1D44CC",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "F11"
         },
         {
-          "kind": "mapped",
-          "tap": "",
-          "hold": "L⇧",
-          "extra": "",
-          "color": "#5E1DCC"
+          "color" : "#5E1DCC",
+          "extra" : "",
+          "hold" : "L⇧",
+          "kind" : "mapped",
+          "tap" : ""
         },
         {
-          "kind": "mapped",
-          "tap": "'",
-          "hold": "L⌃",
-          "extra": "",
-          "color": "#FF00E5"
+          "color" : "#FF00E5",
+          "extra" : "",
+          "hold" : "L⌃",
+          "kind" : "mapped",
+          "tap" : "'"
         },
         {
-          "kind": "mapped",
-          "tap": "Q",
-          "hold": "",
-          "extra": "",
-          "color": "#37CE00"
+          "color" : "#37CE00",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "Q"
         },
         {
-          "kind": "mapped",
-          "tap": "J",
-          "hold": "",
-          "extra": "",
-          "color": "#37CE00"
+          "color" : "#37CE00",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "J"
         },
         {
-          "kind": "mapped",
-          "tap": "K",
-          "hold": "",
-          "extra": "",
-          "color": "#37CE00"
+          "color" : "#37CE00",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "K"
         },
         {
-          "kind": "mapped",
-          "tap": "X",
-          "hold": "",
-          "extra": "",
-          "color": "#37CE00"
+          "color" : "#37CE00",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "X"
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": "",
-          "color": "#FFB900"
+          "color" : "#FFB900",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "mapped",
-          "tap": "←",
-          "hold": "",
-          "extra": "",
-          "color": "#6100FF"
+          "color" : "#6100FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "←"
         },
         {
-          "kind": "mapped",
-          "tap": "→",
-          "hold": "",
-          "extra": "",
-          "color": "#6100FF"
+          "color" : "#6100FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "→"
         },
         {
-          "kind": "mapped",
-          "tap": "L⇧",
-          "hold": "",
-          "extra": "",
-          "color": "#5E1DCC"
+          "color" : "#5E1DCC",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "L⇧"
         },
         {
-          "kind": "mapped",
-          "tap": "⌫",
-          "hold": "",
-          "extra": "",
-          "color": "#F50909"
+          "color" : "#F50909",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "⌫"
         },
         {
-          "kind": "mapped",
-          "tap": "L⌘",
-          "hold": "",
-          "extra": "",
-          "color": "#42FF00"
+          "color" : "#42FF00",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "L⌘"
         },
         {
-          "kind": "mapped",
-          "tap": "L⌘",
-          "hold": "",
-          "extra": "",
-          "color": "#42FF00"
+          "color" : "#42FF00",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "L⌘"
         },
         {
-          "kind": "mapped",
-          "tap": "\\",
-          "hold": "",
-          "extra": "",
-          "color": "#FFF500"
+          "color" : "#FFF500",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "\\"
         },
         {
-          "kind": "mapped",
-          "tap": "6",
-          "hold": "",
-          "extra": "",
-          "color": "#0075FF"
+          "color" : "#0075FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "6"
         },
         {
-          "kind": "mapped",
-          "tap": "7",
-          "hold": "",
-          "extra": "",
-          "color": "#0075FF"
+          "color" : "#0075FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "7"
         },
         {
-          "kind": "mapped",
-          "tap": "8",
-          "hold": "",
-          "extra": "",
-          "color": "#0075FF"
+          "color" : "#0075FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "8"
         },
         {
-          "kind": "mapped",
-          "tap": "9",
-          "hold": "",
-          "extra": "",
-          "color": "#0075FF"
+          "color" : "#0075FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "9"
         },
         {
-          "kind": "mapped",
-          "tap": "0",
-          "hold": "",
-          "extra": "",
-          "color": "#0075FF"
+          "color" : "#0075FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "0"
         },
         {
-          "kind": "mapped",
-          "tap": "-",
-          "hold": "",
-          "extra": "",
-          "color": "#FFF500"
+          "color" : "#FFF500",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "-"
         },
         {
-          "kind": "mapped",
-          "tap": "PgUp",
-          "hold": "",
-          "extra": "",
-          "color": "#1EA2CE"
+          "color" : "#1EA2CE",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "PgUp"
         },
         {
-          "kind": "mapped",
-          "tap": "F",
-          "hold": "",
-          "extra": "",
-          "color": "#37CE00"
+          "color" : "#37CE00",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "F"
         },
         {
-          "kind": "mapped",
-          "tap": "G",
-          "hold": "",
-          "extra": "",
-          "color": "#37CE00"
+          "color" : "#37CE00",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "G"
         },
         {
-          "kind": "mapped",
-          "tap": "C",
-          "hold": "",
-          "extra": "",
-          "color": "#37CE00"
+          "color" : "#37CE00",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "C"
         },
         {
-          "kind": "mapped",
-          "tap": "R",
-          "hold": "",
-          "extra": "",
-          "color": "#37CE00"
+          "color" : "#37CE00",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "R"
         },
         {
-          "kind": "mapped",
-          "tap": "L",
-          "hold": "",
-          "extra": "",
-          "color": "#37CE00"
+          "color" : "#37CE00",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "L"
         },
         {
-          "kind": "mapped",
-          "tap": "=",
-          "hold": "",
-          "extra": "",
-          "color": "#FFF500"
+          "color" : "#FFF500",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "="
         },
         {
-          "kind": "mapped",
-          "tap": "PgDn",
-          "hold": "",
-          "extra": "",
-          "color": "#1EA2CE"
+          "color" : "#1EA2CE",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "PgDn"
         },
         {
-          "kind": "mapped",
-          "tap": "D",
-          "hold": "",
-          "extra": "",
-          "color": "#37CE00"
+          "color" : "#37CE00",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "D"
         },
         {
-          "kind": "mapped",
-          "tap": "H",
-          "hold": "",
-          "extra": "",
-          "color": "#37CE00"
+          "color" : "#37CE00",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "H"
         },
         {
-          "kind": "mapped",
-          "tap": "T",
-          "hold": "",
-          "extra": "",
-          "color": "#37CE00"
+          "color" : "#37CE00",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "T"
         },
         {
-          "kind": "mapped",
-          "tap": "N",
-          "hold": "",
-          "extra": "",
-          "color": "#37CE00"
+          "color" : "#37CE00",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "N"
         },
         {
-          "kind": "mapped",
-          "tap": "S",
-          "hold": "",
-          "extra": "",
-          "color": "#37CE00"
+          "color" : "#37CE00",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "S"
         },
         {
-          "kind": "mapped",
-          "tap": "/",
-          "hold": "",
-          "extra": "",
-          "color": "#FFF500"
+          "color" : "#FFF500",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "\/"
         },
         {
-          "kind": "mapped",
-          "tap": "B",
-          "hold": "",
-          "extra": "",
-          "color": "#37CE00"
+          "color" : "#37CE00",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "B"
         },
         {
-          "kind": "mapped",
-          "tap": "M",
-          "hold": "",
-          "extra": "",
-          "color": "#37CE00"
+          "color" : "#37CE00",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "M"
         },
         {
-          "kind": "mapped",
-          "tap": "W",
-          "hold": "",
-          "extra": "",
-          "color": "#37CE00"
+          "color" : "#37CE00",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "W"
         },
         {
-          "kind": "mapped",
-          "tap": "V",
-          "hold": "",
-          "extra": "",
-          "color": "#37CE00"
+          "color" : "#37CE00",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "V"
         },
         {
-          "kind": "mapped",
-          "tap": "Z",
-          "hold": "R⌃",
-          "extra": "",
-          "color": "#FF00E5"
+          "color" : "#FF00E5",
+          "extra" : "",
+          "hold" : "R⌃",
+          "kind" : "mapped",
+          "tap" : "Z"
         },
         {
-          "kind": "transparent",
-          "tap": "",
-          "hold": "",
-          "extra": ""
+          "extra" : "",
+          "hold" : "",
+          "kind" : "transparent",
+          "tap" : ""
         },
         {
-          "kind": "mapped",
-          "tap": "↓",
-          "hold": "",
-          "extra": "",
-          "color": "#6100FF"
+          "color" : "#6100FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "↓"
         },
         {
-          "kind": "mapped",
-          "tap": "↑",
-          "hold": "",
-          "extra": "",
-          "color": "#6100FF"
+          "color" : "#6100FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "↑"
         },
         {
-          "kind": "mapped",
-          "tap": "[",
-          "hold": "",
-          "extra": "",
-          "color": "#0075FF"
+          "color" : "#0075FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "["
         },
         {
-          "kind": "mapped",
-          "tap": "]",
-          "hold": "",
-          "extra": "",
-          "color": "#0075FF"
+          "color" : "#0075FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "]"
         },
         {
-          "kind": "mapped",
-          "tap": "Dictation",
-          "hold": "",
-          "extra": "",
-          "color": "#FFF500"
+          "color" : "#FFF500",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "Dictation"
         },
         {
-          "kind": "mapped",
-          "tap": "Esc",
-          "hold": "",
-          "extra": "",
-          "color": "#D20404"
+          "color" : "#D20404",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "Esc"
         },
         {
-          "kind": "mapped",
-          "tap": "TO command",
-          "hold": "",
-          "extra": "TO qwerty",
-          "color": "#FF008A"
+          "color" : "#FF008A",
+          "extra" : "TO qwerty",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "TO command"
         },
         {
-          "kind": "mapped",
-          "tap": "⏎",
-          "hold": "",
-          "extra": "",
-          "color": "#0075FF"
+          "color" : "#0075FF",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "⏎"
         },
         {
-          "kind": "mapped",
-          "tap": "Space",
-          "hold": "",
-          "extra": "",
-          "color": "#FFF500"
+          "color" : "#FFF500",
+          "extra" : "",
+          "hold" : "",
+          "kind" : "mapped",
+          "tap" : "Space"
         }
-      ]
+      ],
+      "index" : 6,
+      "title" : "dvorak"
     }
-  ]
+  ],
+  "layoutHash" : "GMrOw",
+  "revision" : "nlzgA0",
+  "title" : "learning dvorak"
 }

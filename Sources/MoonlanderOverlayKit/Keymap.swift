@@ -99,6 +99,9 @@ nonisolated public struct Keymap: Codable, Sendable {
     public var title: String
     /// Oryx revision hash the data was imported from, e.g. "rba3al".
     public var revision: String
+    /// Oryx layout hash the revision belongs to, e.g. "GMrOw"; nil for keymaps
+    /// generated before the board identity was recorded.
+    public var layoutHash: String?
     /// All 72 physical keys, ordered by id.
     public var keys: [PhysicalKey]
     /// Layers ordered by `index`.
@@ -107,9 +110,10 @@ nonisolated public struct Keymap: Codable, Sendable {
     /// The Moonlander Mark I has 72 keys; a keymap must cover exactly those.
     public static let moonlanderKeyCount = 72
 
-    public init(title: String, revision: String, keys: [PhysicalKey], layers: [Layer]) {
+    public init(title: String, revision: String, layoutHash: String? = nil, keys: [PhysicalKey], layers: [Layer]) {
         self.title = title
         self.revision = revision
+        self.layoutHash = layoutHash
         self.keys = keys
         self.layers = layers
     }
